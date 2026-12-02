@@ -1,0 +1,8 @@
+{
+  "name": "Tes Sumatif Bahasa Inggris Kelas VI - SD Negeri 2 Loloan Timur",
+  "description": "Aplikasi Tes Sumatif Bahasa Inggris Kelas VI SD Negeri 2 Loloan Timur dengan sinkronisasi Google Spreadsheet, unduh PDF naskah \u0026 hasil tes, analisis butir soal, serta panel guru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
